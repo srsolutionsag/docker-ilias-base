@@ -30,6 +30,7 @@ RUN docker-php-ext-configure ldap --with-libdir=lib/$(uname -m)-linux-gnu/ \
     && docker-php-ext-configure gd --with-freetype --with-jpeg \
     && docker-php-ext-install \
         gd \
+        gettext \
         ldap \
         mysqli \
         pdo \
